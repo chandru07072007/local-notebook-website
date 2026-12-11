@@ -1,0 +1,2 @@
+# Exclude large desktop installer binaries (exceeds GitHub 100 MB file limit)
+*.exe
