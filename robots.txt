@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chandru07072007.github.io/local-notebook-website/sitemap.xml

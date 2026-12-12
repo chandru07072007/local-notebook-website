@@ -1,0 +1,29 @@
+# Local Notebook
+
+> Local Notebook is a private, offline desktop application for Windows that uses a local Retrieval-Augmented Generation (RAG) system to answer questions from PDFs and local notes.
+
+## Official resources
+
+- Website: https://chandru07072007.github.io/local-notebook-website/
+- Windows installer: https://github.com/chandru07072007/local-Notebooklm-/releases/download/v0.1.0/LocalNotebookSetup-0.1.0.exe
+- Source project: https://github.com/chandru07072007/local-Notebooklm-
+- Developer: https://github.com/chandru07072007
+
+## Key facts
+
+- Runs on Windows 10 and Windows 11.
+- Designed to operate locally and without internet access.
+- Supports Ollama and downloadable local models such as Gemma 3.
+- Grounds answers in selected PDFs and notes.
+- Provides clickable inline citations to source passages.
+- Keeps document content on the user's own machine.
+- The current public software version is 0.1.0.
+- macOS and Linux are listed as in development, not currently supported by the Windows release.
+
+## Main sections
+
+- Overview: https://chandru07072007.github.io/local-notebook-website/#overview
+- Features: https://chandru07072007.github.io/local-notebook-website/#features
+- Download: https://chandru07072007.github.io/local-notebook-website/#download
+- FAQ: https://chandru07072007.github.io/local-notebook-website/#faq
+- Developer: https://chandru07072007.github.io/local-notebook-website/#developer
