@@ -4,7 +4,7 @@
 
 ## Official resources
 
-- Website: https://chandru07072007.github.io/local-notebook-website/
+- Website: https://local-notebook.chandrupalanisamyooo.workers.dev/
 - Windows installer: https://github.com/chandru07072007/local-Notebooklm-/releases/download/v0.1.0/LocalNotebookSetup-0.1.0.exe
 - Source project: https://github.com/chandru07072007/local-Notebooklm-
 - Developer: https://github.com/chandru07072007
@@ -22,8 +22,8 @@
 
 ## Main sections
 
-- Overview: https://chandru07072007.github.io/local-notebook-website/#overview
-- Features: https://chandru07072007.github.io/local-notebook-website/#features
-- Download: https://chandru07072007.github.io/local-notebook-website/#download
-- FAQ: https://chandru07072007.github.io/local-notebook-website/#faq
-- Developer: https://chandru07072007.github.io/local-notebook-website/#developer
+- Overview: https://local-notebook.chandrupalanisamyooo.workers.dev/#overview
+- Features: https://local-notebook.chandrupalanisamyooo.workers.dev/#features
+- Download: https://local-notebook.chandrupalanisamyooo.workers.dev/#download
+- FAQ: https://local-notebook.chandrupalanisamyooo.workers.dev/#faq
+- Developer: https://local-notebook.chandrupalanisamyooo.workers.dev/#developer
