@@ -338,6 +338,7 @@
                     <a href="#overview" data-nav="overview" class="nav-link relative py-1 text-ink after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-ink after:transition-opacity">Overview</a>
                     <a href="#features" data-nav="features" class="nav-link relative py-1 text-muted hover:text-ink transition-colors after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-ink after:opacity-0 after:transition-opacity">Features</a>
                     <a href="#download" data-nav="download" class="nav-link relative py-1 text-muted hover:text-ink transition-colors after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-ink after:opacity-0 after:transition-opacity">Download</a>
+                    <a href="#contributing" data-nav="contributing" class="nav-link relative py-1 text-muted hover:text-ink transition-colors after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-ink after:opacity-0 after:transition-opacity">Contributing</a>
                     <a href="#developer" data-nav="developer" class="nav-link relative py-1 text-muted hover:text-ink transition-colors after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-ink after:opacity-0 after:transition-opacity">Developer</a>
                     <a href="https://github.com/chandru07072007/local-Notebooklm-" target="_blank" rel="noopener noreferrer" class="text-muted hover:text-ink transition-colors">GitHub</a>
                 </nav>
@@ -371,6 +372,7 @@
                 <a href="#overview" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl text-sm font-medium text-ink hover:bg-gblue-50 transition-colors">Overview</a>
                 <a href="#features" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl text-sm font-medium text-muted hover:text-ink hover:bg-gblue-50 transition-colors">Features</a>
                 <a href="#download" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl text-sm font-medium text-muted hover:text-ink hover:bg-gblue-50 transition-colors">Download</a>
+                <a href="#contributing" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl text-sm font-medium text-muted hover:text-ink hover:bg-gblue-50 transition-colors">Contributing</a>
                 <a href="#developer" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl text-sm font-medium text-muted hover:text-ink hover:bg-gblue-50 transition-colors">Developer</a>
                 <a href="https://github.com/chandru07072007/local-Notebooklm-" target="_blank" rel="noopener noreferrer" class="px-3 py-2.5 rounded-xl text-sm font-medium text-muted hover:text-ink hover:bg-gblue-50 transition-colors">GitHub Repository</a>
                 <div class="pt-2 mt-1 border-t border-slate-100 flex items-center justify-between px-3">
@@ -404,11 +406,17 @@
                         </span>
                     </h1>
 
-                    <!-- Solid Dark Charcoal Pill CTA -->
+                    <!-- Solid Dark Charcoal Pill CTA + GitHub Repository Link -->
                     <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
                         <button onclick="scrollToDownload()" class="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-ink hover:bg-black text-white text-[14px] sm:text-[15px] font-medium tracking-[-0.01em] shadow-sm hover:shadow-md transition-all duration-200 hover:scale-[1.03] active:scale-[0.98]">
                             Download for Windows
                         </button>
+                        <a href="https://github.com/chandru07072007/local-Notebooklm-" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/95 hover:bg-white border border-slate-200/90 text-ink text-[14px] sm:text-[15px] font-medium tracking-[-0.01em] shadow-sm hover:shadow transition-all duration-200 hover:scale-[1.02] active:scale-[0.98]">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                            </svg>
+                            <span>View on GitHub</span>
+                        </a>
                     </div>
                 </div>
 
@@ -942,7 +950,121 @@
                 </div>
             </div>
         </section>
-        <!-- 6. DEVELOPER PROFILE CARD SECTION -->
+        <!-- 6. CONTRIBUTING & RELEASE ENGINEERING (COMPACT GUIDE) -->
+        <section id="contributing" class="px-3 sm:px-6 lg:px-8 pb-12 sm:pb-20" aria-labelledby="contributing-heading">
+            <div class="max-w-[1380px] mx-auto rounded-hero bg-[#f5f8fd] border border-slate-200/80 px-5 sm:px-10 lg:px-14 py-12 sm:py-16">
+                <div class="max-w-5xl mx-auto">
+                    <!-- Section Header + GitHub Repo CTA -->
+                    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+                        <div>
+                            <span class="inline-block text-xs font-semibold uppercase tracking-wider text-gblue-600 mb-2">Open Source &bull; Engineering</span>
+                            <h2 id="contributing-heading" class="font-display font-medium text-3xl sm:text-[40px] tracking-[-0.03em] leading-[1.14] text-ink mb-2">
+                                Contributing &amp; Release Guide
+                            </h2>
+                            <p class="text-muted text-sm sm:text-base max-w-2xl">
+                                Simple local setup, offline-isolated pytest gates, and reproducible Windows builds.
+                            </p>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+                            <a href="https://github.com/chandru07072007/local-Notebooklm-" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-ink hover:bg-black text-white text-xs sm:text-sm font-medium shadow-sm transition-all hover:scale-[1.02] active:scale-[0.98]">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                                </svg>
+                                <span>Open on GitHub</span>
+                                <svg class="w-3.5 h-3.5 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                            </a>
+                            <a href="https://github.com/chandru07072007/local-Notebooklm-/releases" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-white hover:bg-gblue-50 border border-slate-200 text-ink text-xs sm:text-sm font-medium transition-colors">
+                                <span>Releases</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 3 Compact Cards: Setup, Testing, Windows Release Build -->
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 mb-6 reveal reveal-d1">
+                        <!-- 1. Local Setup -->
+                        <div class="rounded-card bg-white border border-slate-200/85 p-6 shadow-sm flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-3">
+                                    <span class="text-xs font-semibold uppercase tracking-wider text-gblue-600">1. Local Setup</span>
+                                    <button onclick="copyText('git clone https://github.com/chandru07072007/local-Notebooklm-.git && cd &quot;local  notebook&quot; && pip install -e &quot;.[dev]&quot;', 'Setup commands copied')" class="text-[11px] font-semibold text-gblue-600 hover:text-gblue-700 px-2.5 py-1 rounded-full bg-gblue-50 hover:bg-gblue-100 transition-colors">Copy</button>
+                                </div>
+                                <pre class="rounded-xl bg-[#f8fafd] border border-slate-200/80 p-3 text-[11px] font-mono text-ink overflow-x-auto leading-relaxed mb-3"><code>git clone https://github.com/chandru07072007/local-Notebooklm-.git
+cd "local  notebook"
+pip install -e ".[dev]"</code></pre>
+                            </div>
+                            <div class="text-xs text-muted space-y-1">
+                                <p><strong class="text-ink">Browser tests:</strong> <code class="font-mono text-[11px]">pip install ".[browser]" &amp;&amp; playwright install chromium</code></p>
+                                <p><strong class="text-ink">Packaging:</strong> <code class="font-mono text-[11px]">pip install ".[packaging]"</code></p>
+                            </div>
+                        </div>
+
+                        <!-- 2. Testing & Invariants -->
+                        <div class="rounded-card bg-white border border-slate-200/85 p-6 shadow-sm flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-3">
+                                    <span class="text-xs font-semibold uppercase tracking-wider text-gblue-600">2. Testing &amp; Rules</span>
+                                    <button onclick="copyText('python -m pytest tests/ -v', 'Pytest command copied')" class="text-[11px] font-semibold text-gblue-600 hover:text-gblue-700 px-2.5 py-1 rounded-full bg-gblue-50 hover:bg-gblue-100 transition-colors">Copy</button>
+                                </div>
+                                <pre class="rounded-xl bg-[#f8fafd] border border-slate-200/80 p-3 text-[11px] font-mono text-ink overflow-x-auto mb-3"><code>python -m pytest tests/ -v</code></pre>
+                                <ul class="text-xs text-muted space-y-1.5">
+                                    <li><strong class="text-ink">Offline Isolation:</strong> <code class="font-mono text-[11px]">LOCAL_NOTEBOOK_LOCAL_ONLY=1</code></li>
+                                    <li><strong class="text-ink">PPTX Gate:</strong> <code class="font-mono text-[11px]">validate_pptx(path)</code> passes with 0 errors</li>
+                                    <li><strong class="text-ink">DB Cascade:</strong> Foreign keys use <code class="font-mono text-[11px]">ON DELETE CASCADE</code></li>
+                                    <li><strong class="text-ink">Clean Git:</strong> Keep <code class="font-mono text-[11px]">dist/</code>, <code class="font-mono text-[11px]">build/</code>, <code class="font-mono text-[11px]">*.db</code> out</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 3. Windows Release Build -->
+                        <div class="rounded-card bg-white border border-slate-200/85 p-6 shadow-sm flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-3">
+                                    <span class="text-xs font-semibold uppercase tracking-wider text-gblue-600">3. Windows Build</span>
+                                    <button onclick="copyText('python packaging/build.py', 'Build command copied')" class="text-[11px] font-semibold text-gblue-600 hover:text-gblue-700 px-2.5 py-1 rounded-full bg-gblue-50 hover:bg-gblue-100 transition-colors">Copy</button>
+                                </div>
+                                <pre class="rounded-xl bg-[#f8fafd] border border-slate-200/80 p-3 text-[11px] font-mono text-ink overflow-x-auto mb-3"><code>python packaging/build.py</code></pre>
+                                <ul class="text-xs text-muted space-y-1.5">
+                                    <li><strong class="text-ink">Stage 1 (PyInstaller):</strong> Outputs <code class="font-mono text-[11px]">dist/LocalNotebook/LocalNotebook.exe</code></li>
+                                    <li><strong class="text-ink">Stage 2 (Inno Setup 6):</strong> Compiles <code class="font-mono text-[11px]">dist/LocalNotebookSetup-0.1.0.exe</code></li>
+                                    <li><strong class="text-ink">Smoke Test:</strong> Verify GUI launch &amp; <code class="font-mono text-[11px]">sys._MEIPASS</code> paths</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Collapsible Compact Test Suite Breakdown -->
+                    <details class="group rounded-card bg-white border border-slate-200/85 px-6 py-4 shadow-sm reveal reveal-d2">
+                        <summary class="cursor-pointer list-none flex items-center justify-between gap-4 font-display font-semibold text-sm sm:text-base text-ink">
+                            <span>View Test Suite Breakdown (10 modules)</span>
+                            <span class="text-gblue-600 transition-transform group-open:rotate-45 text-xl leading-none" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="mt-4 pt-4 border-t border-slate-100 overflow-x-auto">
+                            <table class="w-full text-left text-xs border-collapse">
+                                <thead>
+                                    <tr class="text-muted border-b border-slate-200">
+                                        <th class="py-2 pr-4 font-semibold">Test File</th>
+                                        <th class="py-2 font-semibold">Scope</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-100 text-slate-700">
+                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_bootstrap.py</td><td class="py-2">SQLite checks, tag matching, auto-setup wizard, Docker port fallback (11434 &rarr; 11435), system model reuse</td></tr>
+                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_local_storage.py</td><td class="py-2">CRUD, cascade deletes, persisted binary embeddings, notebook rename &amp; chunk stats</td></tr>
+                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_parsers.py</td><td class="py-2">Markdown/HTML extraction, overlap offsets, page tracking</td></tr>
+                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_rag.py</td><td class="py-2">Hybrid cosine + TF-IDF scoring, abstention on out-of-scope queries, <code class="font-mono">[n]</code> citation tokens, live events</td></tr>
+                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_studio.py</td><td class="py-2">Storyboard critique, locked BrandTheme master rules, PPTX/PDF/Study Guide PDF export, OOXML validation</td></tr>
+                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_ui_markdown.py</td><td class="py-2">CommonMark/GFM token rendering, Pygments code highlighting, Tkinter chat ordering &amp; studio viewer</td></tr>
+                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_podcast.py</td><td class="py-2">Dual-host script formatting and audio output generation</td></tr>
+                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_google_rpc.py</td><td class="py-2">batchexecute request serialization, response parsing, runtime overrides</td></tr>
+                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_cli.py</td><td class="py-2">Typer CLI status, notebook lifecycle, and output contracts</td></tr>
+                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_promo_video.py</td><td class="py-2">Optional local check for gitignored <code class="font-mono">promo/</code> renderer (skipif auto-skipped when absent)</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+        <!-- 7. DEVELOPER PROFILE CARD SECTION -->
         <section id="developer" class="px-3 sm:px-6 lg:px-8 pt-4 pb-16 sm:pb-24">
             <div class="max-w-[1380px] mx-auto px-2 sm:px-6">
                 <div class="text-center max-w-2xl mx-auto mb-10 reveal">
@@ -1005,6 +1127,7 @@
                 <a href="#overview" class="hover:text-ink transition-colors">Overview</a>
                 <a href="#features" class="hover:text-ink transition-colors">Features</a>
                 <a href="#download" class="hover:text-ink transition-colors">Download</a>
+                <a href="#contributing" class="hover:text-ink transition-colors">Contributing</a>
                 <a href="#developer" class="hover:text-ink transition-colors">Developer</a>
                 <a href="https://github.com/chandru07072007/local-Notebooklm-" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors">GitHub Repository</a>
             </div>
@@ -1119,7 +1242,7 @@
 
         // Active Nav Underline on Scroll (includes Developer section)
         const navLinks = document.querySelectorAll('.nav-link');
-        const sections = ['overview', 'features', 'download', 'developer'].map(id => document.getElementById(id));
+        const sections = ['overview', 'features', 'download', 'contributing', 'developer'].map(id => document.getElementById(id));
         const navObs = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
