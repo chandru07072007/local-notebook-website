@@ -337,6 +337,7 @@
                 <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-7 text-[14px] font-medium">
                     <a href="#overview" data-nav="overview" class="nav-link relative py-1 text-ink after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-ink after:transition-opacity">Overview</a>
                     <a href="#features" data-nav="features" class="nav-link relative py-1 text-muted hover:text-ink transition-colors after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-ink after:opacity-0 after:transition-opacity">Features</a>
+                    <a href="#models" data-nav="models" class="nav-link relative py-1 text-muted hover:text-ink transition-colors after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-ink after:opacity-0 after:transition-opacity">Models</a>
                     <a href="#download" data-nav="download" class="nav-link relative py-1 text-muted hover:text-ink transition-colors after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-ink after:opacity-0 after:transition-opacity">Download</a>
                     <a href="#contributing" data-nav="contributing" class="nav-link relative py-1 text-muted hover:text-ink transition-colors after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-ink after:opacity-0 after:transition-opacity">Contributing</a>
                     <a href="#developer" data-nav="developer" class="nav-link relative py-1 text-muted hover:text-ink transition-colors after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-ink after:opacity-0 after:transition-opacity">Developer</a>
@@ -371,6 +372,7 @@
             <nav aria-label="Mobile navigation" class="flex flex-col gap-1">
                 <a href="#overview" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl text-sm font-medium text-ink hover:bg-gblue-50 transition-colors">Overview</a>
                 <a href="#features" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl text-sm font-medium text-muted hover:text-ink hover:bg-gblue-50 transition-colors">Features</a>
+                <a href="#models" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl text-sm font-medium text-muted hover:text-ink hover:bg-gblue-50 transition-colors">Models</a>
                 <a href="#download" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl text-sm font-medium text-muted hover:text-ink hover:bg-gblue-50 transition-colors">Download</a>
                 <a href="#contributing" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl text-sm font-medium text-muted hover:text-ink hover:bg-gblue-50 transition-colors">Contributing</a>
                 <a href="#developer" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl text-sm font-medium text-muted hover:text-ink hover:bg-gblue-50 transition-colors">Developer</a>
@@ -878,6 +880,59 @@
             </div>
         </section>
 
+        <!-- 3B. SUPPORTED LOCAL MODELS (MINIMALIST WHITE-SPACE SHOWCASE) -->
+        <section id="models" class="bg-white py-20 sm:py-28 px-5 sm:px-10" aria-labelledby="models-heading">
+            <div class="max-w-[1200px] mx-auto">
+                <!-- Spacious Centered Header -->
+                <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-14 reveal">
+                    <span class="inline-block text-xs font-semibold uppercase tracking-wider text-gblue-600 mb-3">Local Model Library</span>
+                    <h2 id="models-heading" class="font-display font-medium text-3xl sm:text-[44px] tracking-[-0.03em] leading-[1.14] text-ink mb-4">
+                        Run 17 local models, zero cloud.
+                    </h2>
+                    <p class="text-muted text-base sm:text-lg leading-relaxed">
+                        Choose a lightweight, ternary, or vision-capable model — copy the command and run completely offline.
+                    </p>
+                </div>
+
+                <!-- Minimalist Provider Logo Strip -->
+                <div id="provider-logo-strip" class="flex flex-wrap items-center justify-center gap-3 sm:gap-5 mb-10 reveal" aria-label="Supported AI model labs">
+                    <!-- Populated dynamically with clean lab emblems -->
+                </div>
+
+                <!-- Clean Filter Pills -->
+                <div class="flex flex-wrap items-center justify-center gap-2 mb-10 sm:mb-12 reveal" role="group" aria-label="Filter local models">
+                    <button type="button" onclick="setModelFilter('featured')" data-model-filter="featured" aria-pressed="true" class="model-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-ink text-white transition-all">
+                        Featured (6)
+                    </button>
+                    <button type="button" onclick="setModelFilter('all')" data-model-filter="all" aria-pressed="false" class="model-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-slate-200 text-muted hover:text-ink hover:border-slate-300 transition-all">
+                        All Models (17)
+                    </button>
+                    <button type="button" onclick="setModelFilter('vision')" data-model-filter="vision" aria-pressed="false" class="model-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-slate-200 text-muted hover:text-ink hover:border-slate-300 transition-all">
+                        Vision (3)
+                    </button>
+                    <button type="button" onclick="setModelFilter('compact')" data-model-filter="compact" aria-pressed="false" class="model-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-slate-200 text-muted hover:text-ink hover:border-slate-300 transition-all">
+                        &le; 4 GB (5)
+                    </button>
+                    <button type="button" onclick="setModelFilter('ternary')" data-model-filter="ternary" aria-pressed="false" class="model-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-slate-200 text-muted hover:text-ink hover:border-slate-300 transition-all">
+                        Ternary 1.58-bit (3)
+                    </button>
+                </div>
+
+                <!-- Spacious White Model Cards Grid -->
+                <div id="models-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+                    <!-- Populated dynamically from localModels -->
+                </div>
+
+                <!-- Progressive Disclosure Toggle -->
+                <div id="models-expand-wrap" class="mt-10 text-center">
+                    <button type="button" onclick="setModelFilter('all')" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white border border-slate-200 hover:border-gblue-300 hover:bg-gblue-50/50 text-sm font-medium text-ink transition-all shadow-sm">
+                        <span>Show all 17 models</span>
+                        <svg class="w-4 h-4 text-gblue-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
         <!-- 4. "GET THE APP" DESKTOP DOWNLOAD SECTION -->
         <section id="download" class="px-3 sm:px-6 lg:px-8 py-12 sm:py-20">
             <div class="max-w-[1380px] mx-auto rounded-hero bg-[#f2f6fc] px-5 sm:px-12 py-16 sm:py-24">
@@ -955,14 +1010,14 @@
             <div class="max-w-[1380px] mx-auto rounded-hero bg-[#f5f8fd] border border-slate-200/80 px-5 sm:px-10 lg:px-14 py-12 sm:py-16">
                 <div class="max-w-5xl mx-auto">
                     <!-- Section Header + GitHub Repo CTA -->
-                    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 reveal">
                         <div>
                             <span class="inline-block text-xs font-semibold uppercase tracking-wider text-gblue-600 mb-2">Open Source &bull; Engineering</span>
                             <h2 id="contributing-heading" class="font-display font-medium text-3xl sm:text-[40px] tracking-[-0.03em] leading-[1.14] text-ink mb-2">
                                 Contributing &amp; Release Guide
                             </h2>
                             <p class="text-muted text-sm sm:text-base max-w-2xl">
-                                Simple local setup, offline-isolated pytest gates, and reproducible Windows builds.
+                                Explore the source code, local dev setup, test suite, and Windows release workflow on GitHub.
                             </p>
                         </div>
                         <div class="flex flex-wrap items-center gap-2.5 shrink-0">
@@ -978,89 +1033,6 @@
                             </a>
                         </div>
                     </div>
-
-                    <!-- 3 Compact Cards: Setup, Testing, Windows Release Build -->
-                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 mb-6 reveal reveal-d1">
-                        <!-- 1. Local Setup -->
-                        <div class="rounded-card bg-white border border-slate-200/85 p-6 shadow-sm flex flex-col justify-between">
-                            <div>
-                                <div class="flex items-center justify-between gap-2 mb-3">
-                                    <span class="text-xs font-semibold uppercase tracking-wider text-gblue-600">1. Local Setup</span>
-                                    <button onclick="copyText('git clone https://github.com/chandru07072007/local-Notebooklm-.git && cd &quot;local  notebook&quot; && pip install -e &quot;.[dev]&quot;', 'Setup commands copied')" class="text-[11px] font-semibold text-gblue-600 hover:text-gblue-700 px-2.5 py-1 rounded-full bg-gblue-50 hover:bg-gblue-100 transition-colors">Copy</button>
-                                </div>
-                                <pre class="rounded-xl bg-[#f8fafd] border border-slate-200/80 p-3 text-[11px] font-mono text-ink overflow-x-auto leading-relaxed mb-3"><code>git clone https://github.com/chandru07072007/local-Notebooklm-.git
-cd "local  notebook"
-pip install -e ".[dev]"</code></pre>
-                            </div>
-                            <div class="text-xs text-muted space-y-1">
-                                <p><strong class="text-ink">Browser tests:</strong> <code class="font-mono text-[11px]">pip install ".[browser]" &amp;&amp; playwright install chromium</code></p>
-                                <p><strong class="text-ink">Packaging:</strong> <code class="font-mono text-[11px]">pip install ".[packaging]"</code></p>
-                            </div>
-                        </div>
-
-                        <!-- 2. Testing & Invariants -->
-                        <div class="rounded-card bg-white border border-slate-200/85 p-6 shadow-sm flex flex-col justify-between">
-                            <div>
-                                <div class="flex items-center justify-between gap-2 mb-3">
-                                    <span class="text-xs font-semibold uppercase tracking-wider text-gblue-600">2. Testing &amp; Rules</span>
-                                    <button onclick="copyText('python -m pytest tests/ -v', 'Pytest command copied')" class="text-[11px] font-semibold text-gblue-600 hover:text-gblue-700 px-2.5 py-1 rounded-full bg-gblue-50 hover:bg-gblue-100 transition-colors">Copy</button>
-                                </div>
-                                <pre class="rounded-xl bg-[#f8fafd] border border-slate-200/80 p-3 text-[11px] font-mono text-ink overflow-x-auto mb-3"><code>python -m pytest tests/ -v</code></pre>
-                                <ul class="text-xs text-muted space-y-1.5">
-                                    <li><strong class="text-ink">Offline Isolation:</strong> <code class="font-mono text-[11px]">LOCAL_NOTEBOOK_LOCAL_ONLY=1</code></li>
-                                    <li><strong class="text-ink">PPTX Gate:</strong> <code class="font-mono text-[11px]">validate_pptx(path)</code> passes with 0 errors</li>
-                                    <li><strong class="text-ink">DB Cascade:</strong> Foreign keys use <code class="font-mono text-[11px]">ON DELETE CASCADE</code></li>
-                                    <li><strong class="text-ink">Clean Git:</strong> Keep <code class="font-mono text-[11px]">dist/</code>, <code class="font-mono text-[11px]">build/</code>, <code class="font-mono text-[11px]">*.db</code> out</li>
-                                </ul>
-                            </div>
-                        </div>
-
-                        <!-- 3. Windows Release Build -->
-                        <div class="rounded-card bg-white border border-slate-200/85 p-6 shadow-sm flex flex-col justify-between">
-                            <div>
-                                <div class="flex items-center justify-between gap-2 mb-3">
-                                    <span class="text-xs font-semibold uppercase tracking-wider text-gblue-600">3. Windows Build</span>
-                                    <button onclick="copyText('python packaging/build.py', 'Build command copied')" class="text-[11px] font-semibold text-gblue-600 hover:text-gblue-700 px-2.5 py-1 rounded-full bg-gblue-50 hover:bg-gblue-100 transition-colors">Copy</button>
-                                </div>
-                                <pre class="rounded-xl bg-[#f8fafd] border border-slate-200/80 p-3 text-[11px] font-mono text-ink overflow-x-auto mb-3"><code>python packaging/build.py</code></pre>
-                                <ul class="text-xs text-muted space-y-1.5">
-                                    <li><strong class="text-ink">Stage 1 (PyInstaller):</strong> Outputs <code class="font-mono text-[11px]">dist/LocalNotebook/LocalNotebook.exe</code></li>
-                                    <li><strong class="text-ink">Stage 2 (Inno Setup 6):</strong> Compiles <code class="font-mono text-[11px]">dist/LocalNotebookSetup-0.3.1.exe</code></li>
-                                    <li><strong class="text-ink">Smoke Test:</strong> Verify GUI launch &amp; <code class="font-mono text-[11px]">sys._MEIPASS</code> paths</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Collapsible Compact Test Suite Breakdown -->
-                    <details class="group rounded-card bg-white border border-slate-200/85 px-6 py-4 shadow-sm reveal reveal-d2">
-                        <summary class="cursor-pointer list-none flex items-center justify-between gap-4 font-display font-semibold text-sm sm:text-base text-ink">
-                            <span>View Test Suite Breakdown (10 modules)</span>
-                            <span class="text-gblue-600 transition-transform group-open:rotate-45 text-xl leading-none" aria-hidden="true">+</span>
-                        </summary>
-                        <div class="mt-4 pt-4 border-t border-slate-100 overflow-x-auto">
-                            <table class="w-full text-left text-xs border-collapse">
-                                <thead>
-                                    <tr class="text-muted border-b border-slate-200">
-                                        <th class="py-2 pr-4 font-semibold">Test File</th>
-                                        <th class="py-2 font-semibold">Scope</th>
-                                    </tr>
-                                </thead>
-                                <tbody class="divide-y divide-slate-100 text-slate-700">
-                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_bootstrap.py</td><td class="py-2">SQLite checks, tag matching, auto-setup wizard, Docker port fallback (11434 &rarr; 11435), system model reuse</td></tr>
-                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_local_storage.py</td><td class="py-2">CRUD, cascade deletes, persisted binary embeddings, notebook rename &amp; chunk stats</td></tr>
-                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_parsers.py</td><td class="py-2">Markdown/HTML extraction, overlap offsets, page tracking</td></tr>
-                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_rag.py</td><td class="py-2">Hybrid cosine + TF-IDF scoring, abstention on out-of-scope queries, <code class="font-mono">[n]</code> citation tokens, live events</td></tr>
-                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_studio.py</td><td class="py-2">Storyboard critique, locked BrandTheme master rules, PPTX/PDF/Study Guide PDF export, OOXML validation</td></tr>
-                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_ui_markdown.py</td><td class="py-2">CommonMark/GFM token rendering, Pygments code highlighting, Tkinter chat ordering &amp; studio viewer</td></tr>
-                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_podcast.py</td><td class="py-2">Dual-host script formatting and audio output generation</td></tr>
-                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_google_rpc.py</td><td class="py-2">batchexecute request serialization, response parsing, runtime overrides</td></tr>
-                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_cli.py</td><td class="py-2">Typer CLI status, notebook lifecycle, and output contracts</td></tr>
-                                    <tr><td class="py-2 pr-4 font-mono text-ink whitespace-nowrap">tests/test_promo_video.py</td><td class="py-2">Optional local check for gitignored <code class="font-mono">promo/</code> renderer (skipif auto-skipped when absent)</td></tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </details>
                 </div>
             </div>
         </section>
@@ -1126,6 +1098,7 @@ pip install -e ".[dev]"</code></pre>
             <div class="flex flex-wrap items-center justify-center gap-6 text-xs font-medium text-muted">
                 <a href="#overview" class="hover:text-ink transition-colors">Overview</a>
                 <a href="#features" class="hover:text-ink transition-colors">Features</a>
+                <a href="#models" class="hover:text-ink transition-colors">Models</a>
                 <a href="#download" class="hover:text-ink transition-colors">Download</a>
                 <a href="#contributing" class="hover:text-ink transition-colors">Contributing</a>
                 <a href="#developer" class="hover:text-ink transition-colors">Developer</a>
@@ -1242,7 +1215,7 @@ pip install -e ".[dev]"</code></pre>
 
         // Active Nav Underline on Scroll (includes Developer section)
         const navLinks = document.querySelectorAll('.nav-link');
-        const sections = ['overview', 'features', 'download', 'contributing', 'developer'].map(id => document.getElementById(id));
+        const sections = ['overview', 'features', 'models', 'download', 'contributing', 'developer'].map(id => document.getElementById(id));
         const navObs = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
@@ -1710,6 +1683,167 @@ pip install -e ".[dev]"</code></pre>
                 toast.classList.add('translate-y-16', 'opacity-0');
             }, 2500);
         }
+
+        /* =========================================================
+           8. SUPPORTED LOCAL MODELS CATALOG (17 MODELS + LOGOS)
+           ========================================================= */
+        const providerLogos = {
+            alibaba: {
+                label: 'Alibaba',
+                svg: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3L4 7.5v9L12 21l8-4.5v-9L12 3Z" stroke="#6366F1" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 8.5l4 2.25v4.5L12 17.5l-4-2.25v-4.5L12 8.5Z" fill="#6366F1" fill-opacity="0.18" stroke="#6366F1" stroke-width="1.4"/><circle cx="12" cy="13" r="1.5" fill="#6366F1"/></svg>'
+            },
+            prism: {
+                label: 'Prism ML',
+                svg: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5L3.5 19h17L12 3.5Z" stroke="#0EA5E9" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 3.5v15.5M7.8 11.5l8.4 7.5" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round"/></svg>'
+            },
+            ibm: {
+                label: 'IBM',
+                svg: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 10h16M6 14h12M4 18h16" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round"/></svg>'
+            },
+            nvidia: {
+                label: 'NVIDIA',
+                svg: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12c2.8-4.5 7-6.5 11.5-5.5 2.6.6 4.5 2.7 4.5 5.5s-1.9 4.9-4.5 5.5C11 18.5 6.8 16.5 4 12Z" stroke="#16A34A" stroke-width="1.8" stroke-linejoin="round"/><circle cx="13.5" cy="12" r="2.2" fill="#16A34A"/></svg>'
+            },
+            mistral: {
+                label: 'Mistral AI',
+                svg: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="5" width="4" height="4" rx="0.8" fill="#F97316"/><rect x="16" y="5" width="4" height="4" rx="0.8" fill="#F97316"/><rect x="4" y="10" width="16" height="4" rx="0.8" fill="#EA580C"/><rect x="4" y="15" width="4" height="4" rx="0.8" fill="#C2410C"/><rect x="10" y="15" width="4" height="4" rx="0.8" fill="#F97316"/><rect x="16" y="15" width="4" height="4" rx="0.8" fill="#C2410C"/></svg>'
+            },
+            microsoft: {
+                label: 'Microsoft',
+                svg: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="7.2" height="7.2" rx="1.2" fill="#2563EB"/><rect x="12.8" y="4" width="7.2" height="7.2" rx="1.2" fill="#3B82F6"/><rect x="4" y="12.8" width="7.2" height="7.2" rx="1.2" fill="#60A5FA"/><rect x="12.8" y="12.8" width="7.2" height="7.2" rx="1.2" fill="#1D4ED8"/></svg>'
+            },
+            google: {
+                label: 'Google',
+                svg: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3Z" fill="#2563EB" fill-opacity="0.16" stroke="#2563EB" stroke-width="1.8" stroke-linejoin="round"/></svg>'
+            },
+            huggingface: {
+                label: 'Hugging Face',
+                svg: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="#D97706" stroke-width="1.8" fill="#FEF3C7"/><circle cx="9.2" cy="10.5" r="1.1" fill="#92400E"/><circle cx="14.8" cy="10.5" r="1.1" fill="#92400E"/><path d="M8.8 14.3c.9 1.3 2 1.9 3.2 1.9s2.3-.6 3.2-1.9" stroke="#92400E" stroke-width="1.6" stroke-linecap="round"/></svg>'
+            },
+            meta: {
+                label: 'Meta',
+                svg: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 14.5c0-3.2 2.1-6 4.4-6 1.8 0 2.9 1.5 3.6 3.1.7-1.6 1.8-3.1 3.6-3.1 2.3 0 4.4 2.8 4.4 6 0 2.2-1.3 3.5-3 3.5-1.9 0-3.1-1.6-5-5-1.9 3.4-3.1 5-5 5-1.7 0-3-1.3-3-3.5Z" stroke="#0284C7" stroke-width="1.9" stroke-linejoin="round"/></svg>'
+            }
+        };
+
+        const localModels = [
+            { name: 'Qwen3.5 4B Vision', provider: 'Alibaba', logo: 'alibaba', context: '262K (1M)', size: '4.3 GB', sizeGb: 4.3, speed: '~63 (Q4)', license: 'Apache 2.0', command: 'ollama run qwen3.5:4b', tag: 'Vision', featured: true },
+            { name: 'Bonsai 2 2B 1.58-bit', provider: 'Prism ML', logo: 'prism', context: '262K', size: '1.3 GB', sizeGb: 1.3, speed: '~200+ (Ternary)', license: 'Apache 2.0', command: 'hf.co/prism-ml/Ternary-Bonsai-2-2B-gguf', tag: '1.58-bit', featured: true },
+            { name: 'Bonsai 2 4B 1.58-bit', provider: 'Prism ML', logo: 'prism', context: '262K', size: '2.5 GB', sizeGb: 2.5, speed: '~155 (Ternary)', license: 'Apache 2.0', command: 'hf.co/prism-ml/Ternary-Bonsai-2-4B-gguf', tag: '1.58-bit', featured: false },
+            { name: 'Bonsai 2 9B 1.58-bit', provider: 'Prism ML', logo: 'prism', context: '262K', size: '3.5 GB', sizeGb: 3.5, speed: '~87 (Ternary)', license: 'Apache 2.0', command: 'hf.co/prism-ml/Ternary-Bonsai-2-9B-gguf', tag: '1.58-bit', featured: false },
+            { name: 'Granite 4.2 3B', provider: 'IBM', logo: 'ibm', context: '128K (512K)', size: '5.1 GB', sizeGb: 5.1, speed: '~77 (Q4)', license: 'Apache 2.0', command: 'ollama run hf.co/ibm-granite/granite-4.2-3b-GGUF', tag: null, featured: false },
+            { name: 'Nemotron 3 Nano 4B', provider: 'NVIDIA', logo: 'nvidia', context: '262K', size: '3.8 GB', sizeGb: 3.8, speed: '~65 (Q4)', license: 'NVIDIA Open', command: 'ollama run nemotron-3-nano:4b', tag: null, featured: true },
+            { name: 'Ministral 3 3B Vision', provider: 'Mistral AI', logo: 'mistral', context: '256K', size: '6.4 GB', sizeGb: 6.4, speed: '~65 (Q4)', license: 'Apache 2.0', command: 'ollama run ministral-3:3b', tag: 'Vision', featured: true },
+            { name: 'Phi-4 Mini 3.8B', provider: 'Microsoft', logo: 'microsoft', context: '128K', size: '7.0 GB', sizeGb: 7.0, speed: '~62 (Q4)', license: 'MIT', command: 'ollama run phi4-mini', tag: null, featured: false },
+            { name: 'Gemma 3 4B Vision', provider: 'Google', logo: 'google', context: '128K', size: '5.2 GB', sizeGb: 5.2, speed: '~53 (QAT)', license: 'Gemma Terms', command: 'ollama run gemma3:4b-it-qat', tag: 'Vision', featured: true },
+            { name: 'SmolLM3 3B', provider: 'Hugging Face', logo: 'huggingface', context: '64K (128K)', size: '4.7 GB', sizeGb: 4.7, speed: '~85 (Q4)', license: 'Apache 2.0', command: 'ollama run hf.co/HuggingFaceTB/SmolLM3-3B', tag: null, featured: false },
+            { name: 'Llama 3.2 3B', provider: 'Meta', logo: 'meta', context: '128K', size: '6.0 GB', sizeGb: 6.0, speed: '~76 (Q4)', license: 'Llama Comm.', command: 'ollama run llama3.2:3b', tag: null, featured: true },
+            { name: 'Qwen3 1.7B', provider: 'Alibaba', logo: 'alibaba', context: '32K', size: '5.1 GB', sizeGb: 5.1, speed: '~120 (Q4)', license: 'Apache 2.0', command: 'ollama run qwen3:1.7b', tag: null, featured: false },
+            { name: 'Qwen3 4B', provider: 'Alibaba', logo: 'alibaba', context: '32K–262K', size: '7.5 GB', sizeGb: 7.5, speed: '~60 (Q4)', license: 'Apache 2.0', command: 'ollama run qwen3:4b', tag: null, featured: false },
+            { name: 'Qwen3 8B', provider: 'Alibaba', logo: 'alibaba', context: '128K', size: '10.0 GB', sizeGb: 10.0, speed: '~33 (Q4)', license: 'Apache 2.0', command: 'ollama run qwen3:8b', tag: null, featured: false },
+            { name: 'Qwen2.5 3B', provider: 'Alibaba', logo: 'alibaba', context: '32K', size: '3.5 GB', sizeGb: 3.5, speed: '~91 (Q4)', license: 'Qwen Research', command: 'ollama run qwen2.5:3b', tag: null, featured: false },
+            { name: 'Qwen2.5 7B', provider: 'Alibaba', logo: 'alibaba', context: '128K', size: '7.0 GB', sizeGb: 7.0, speed: '~38 (Q4)', license: 'Apache 2.0', command: 'ollama run qwen2.5:7b', tag: null, featured: false },
+            { name: 'Qwen2.5 14B', provider: 'Alibaba', logo: 'alibaba', context: '128K', size: '15.5 GB', sizeGb: 15.5, speed: '4.2 (Offload)', license: 'Apache 2.0', command: 'ollama run qwen2.5:14b', tag: null, featured: false }
+        ];
+
+        const providerStrip = document.getElementById('provider-logo-strip');
+        if (providerStrip) {
+            providerStrip.innerHTML = Object.values(providerLogos).map(p => `
+                <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#f8fafd] border border-slate-200/80 text-xs font-medium text-ink">
+                    ${p.svg}
+                    <span>${p.label}</span>
+                </div>
+            `).join('');
+        }
+
+        let currentModelFilter = 'featured';
+
+        function copyModelCommand(index) {
+            const m = localModels[index];
+            if (m) copyText(m.command, `Copied ${m.name} command`);
+        }
+
+        function setModelFilter(filter) {
+            currentModelFilter = filter;
+            document.querySelectorAll('.model-filter-btn').forEach(btn => {
+                const isActive = btn.getAttribute('data-model-filter') === filter;
+                btn.setAttribute('aria-pressed', String(isActive));
+                btn.className = isActive
+                    ? 'model-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-ink text-white transition-all'
+                    : 'model-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-slate-200 text-muted hover:text-ink hover:border-slate-300 transition-all';
+            });
+            renderModels();
+        }
+
+        function renderModels() {
+            const grid = document.getElementById('models-grid');
+            const expandWrap = document.getElementById('models-expand-wrap');
+            if (!grid) return;
+
+            const filtered = localModels
+                .map((model, index) => ({ ...model, _idx: index }))
+                .filter(m => {
+                    if (currentModelFilter === 'featured') return m.featured;
+                    if (currentModelFilter === 'vision') return m.tag === 'Vision';
+                    if (currentModelFilter === 'compact') return m.sizeGb <= 4.0;
+                    if (currentModelFilter === 'ternary') return m.tag === '1.58-bit';
+                    return true;
+                });
+
+            grid.innerHTML = filtered.map(m => {
+                const logoObj = providerLogos[m.logo];
+                const badgeHtml = m.tag === 'Vision'
+                    ? '<span class="px-2.5 py-1 rounded-full bg-gblue-50 text-gblue-700 text-[11px] font-semibold shrink-0">Vision</span>'
+                    : m.tag === '1.58-bit'
+                        ? '<span class="px-2.5 py-1 rounded-full bg-sky-50 text-sky-700 text-[11px] font-semibold shrink-0">1.58-bit</span>'
+                        : '';
+
+                return `
+                    <article class="rounded-card bg-white border border-slate-200/80 p-6 sm:p-7 flex flex-col justify-between gap-5 hover:border-gblue-200 hover:shadow-md transition-all">
+                        <div class="flex items-start justify-between gap-3">
+                            <div class="flex items-center gap-3.5 min-w-0">
+                                <div class="w-11 h-11 rounded-2xl bg-[#f8fafd] border border-slate-200/70 flex items-center justify-center shrink-0">
+                                    ${logoObj ? logoObj.svg : ''}
+                                </div>
+                                <div class="min-w-0">
+                                    <h3 class="font-display font-semibold text-base text-ink truncate" title="${m.name}">${m.name}</h3>
+                                    <p class="text-xs text-muted truncate">${m.provider} &bull; ${m.license}</p>
+                                </div>
+                            </div>
+                            ${badgeHtml}
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 py-3.5 border-y border-slate-100 text-center">
+                            <div class="min-w-0">
+                                <span class="block text-[11px] text-muted">Size</span>
+                                <span class="font-display font-semibold text-sm text-ink whitespace-nowrap">${m.size}</span>
+                            </div>
+                            <div class="min-w-0">
+                                <span class="block text-[11px] text-muted">Context</span>
+                                <span class="font-display font-semibold text-sm text-ink whitespace-nowrap">${m.context}</span>
+                            </div>
+                            <div class="min-w-0">
+                                <span class="block text-[11px] text-muted">Speed</span>
+                                <span class="font-display font-semibold text-[13px] text-ink truncate block" title="${m.speed}">${m.speed}</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-[#f8fafd] border border-slate-200/70">
+                            <code class="text-[11px] font-mono text-ink truncate" title="${m.command}">${m.command}</code>
+                            <button type="button" onclick="copyModelCommand(${m._idx})" aria-label="Copy command for ${m.name}" class="shrink-0 px-3 py-1 rounded-full bg-white hover:bg-gblue-50 border border-slate-200 text-[11px] font-semibold text-gblue-700 transition-colors">
+                                Copy
+                            </button>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+
+            if (expandWrap) {
+                expandWrap.classList.toggle('hidden', currentModelFilter !== 'featured');
+            }
+        }
+
+        renderModels();
     </script>
 </body>
 </html>
